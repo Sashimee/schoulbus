@@ -100,7 +100,9 @@ export const fr: Contenu = {
       `Trois choses sortent quand même : l’application compte ses pages vues, activer les ` +
       `notifications dépose un identifiant d’appareil anonyme sur un serveur le temps de ` +
       `l’abonnement, et écrire les trajets dans Google Agenda envoie à Google le prénom de ` +
-      `l’enfant et le nom de son arrêt. Ni votre adresse, ni les cycles.`,
+      `l’enfant, le libellé et les horaires des trajets et des passages au Dillendapp, le nom ` +
+      `de son arrêt et le temps de marche estimé jusqu’à l’arrêt. Ni votre adresse, ni les ` +
+      `cycles.`,
   },
 
   ecrans: {
@@ -233,8 +235,8 @@ export const fr: Contenu = {
         titre: 'Trois choses sortent quand même',
         texte:
           `Les pages vues, un identifiant d’appareil anonyme si vous activez les ` +
-          `notifications, et le prénom de l’enfant si vous écrivez les trajets dans ` +
-          `Google Agenda.`,
+          `notifications, et le prénom de l’enfant avec ses trajets et leurs horaires si vous ` +
+          `les écrivez dans Google Agenda.`,
       },
     ],
     lien: 'Lire la page « Limites »',
