@@ -10,20 +10,28 @@ schoulbus#61 (T05), #62 (T16), #63 (T26).
 
 ## Status
 
-- Fait : agent `regenerateur-captures`, `RESUME.md` versionné (retiré du `.gitignore`).
-- Next : T05 — relancer la CI de #59 et #60, fusionner #59 puis #60 dans `dev`, puis la
-  publication `dev → main` constatée sur le site (sonde Dokploy).
-- Ensuite : T16 après la mise en production du plan campus (app T15) ; T26 publié **en même
-  temps** que les retards signalés (app T25), jamais avant — il rouvre le « 0 » et sa note.
+- Fait : agent `regenerateur-captures`, `RESUME.md` versionné (#64) ; #59 et #60 fusionnées ;
+  publication `dev → main` #65 (6827eaf) **constatée en ligne le 2026-12-22** — Dokploy
+  déployé à 15:06 UTC, cinq langues en 200, apex en 301, paquet preact ≈ 21 ko. T05 (#61) et
+  #58 fermés.
+- Next : rien de prêt dans la vitrine. T16 (#62) attend la mise en production du plan campus
+  (app T15) ; T26 (#63) se publie **en même temps** que les retards signalés (app T25), jamais
+  avant — il rouvre le « 0 » et sa note.
+- Boucle `/loop` en cours (2026-12-22, demandée par Alex via l'Orchestrator) : elle surveille
+  l'application et reprend T16 dès que T15 est en ligne.
 
 ## State
 
-- `main` = `dev` = 783d519. PR ouvertes : #59 (docs), #60 (preact, après #59).
-- La mémoire « Ce n'est plus React » est en avance : #60 n'est pas fusionnée.
+- `main` = 6827eaf (publication #65). `dev` = `main` + ce RESUME.
+- Issues ouvertes : #62 (T16), #63 (T26).
+- Tableau de bord : https://claude.ai/artifact/AtA7gfbHxmURXUVACbnaZk — données construites
+  par `construire.py` (scratchpad de la session, hors dépôt : plan `origin/dev` de
+  l'application, `gh`, git), téléversées en ressources puis pointées par `datasets/*`.
 
 ## Blockers
 
-- Aucun propre à la vitrine.
+- Aucun propre à la vitrine. Côté application : `Waiting on Alex:` accès à la base de
+  production pour la sauvegarde (app#23).
 
 ## Files
 
