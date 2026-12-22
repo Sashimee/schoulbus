@@ -163,8 +163,13 @@ export type Contenu = {
      * Un « 0 » affiché en grand se relit vite comme « rien ne sort », et ce serait faux :
      * l'application compte ses pages vues, une notification suppose un identifiant
      * d'appareil déposé sur un serveur le temps de l'abonnement, et l'export vers Google
-     * Agenda envoie à Google le prénom de l'enfant et le nom de son arrêt. La note n'est
-     * pas une précaution juridique, c'est ce qui rend le chiffre vrai.
+     * Agenda envoie à Google le prénom de l'enfant, le libellé et les horaires des trajets
+     * et des passages au Dillendapp, le nom de son arrêt et le temps de marche estimé. La
+     * note n'est pas une précaution juridique, c'est ce qui rend le chiffre vrai.
+     *
+     * Sa liste suit ce que `src/lib/agenda/evenements.ts` écrit chez Google sur le `main`
+     * de l'application — pas sur sa branche `dev`, ni ce qu'en disait `agenda.googlePortee`,
+     * en deçà du code jusqu'à app#73. Elle l'a sous-estimé jusqu'au 22 décembre 2026 (#67).
      *
      * LA TROISIÈME MANQUAIT jusqu'au 8 septembre, et la note affirmait même le contraire
      * — « ni les prénoms ». C'était la seule affirmation de la vitrine que l'application

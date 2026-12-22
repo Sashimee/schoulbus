@@ -82,8 +82,9 @@ export const de: Contenu = {
       `Drei Dinge verlassen das Gerät dennoch: Die Anwendung zählt ihre Seitenaufrufe, wer ` +
       `Benachrichtigungen einschaltet, hinterlegt für die Dauer des Abonnements eine anonyme ` +
       `Gerätekennung auf einem Server, und wer die Fahrten in Google Kalender schreibt, sendet ` +
-      `den Vornamen des Kindes und den Namen seiner Haltestelle an Google. Weder Ihre Adresse ` +
-      `noch die Zyklen.`,
+      `den Vornamen des Kindes, die Bezeichnung und die Uhrzeiten der Fahrten und des Bringens ` +
+      `und Abholens im Dillendapp, den Namen seiner Haltestelle und die geschätzte Gehzeit zur ` +
+      `Haltestelle an Google. Weder Ihre Adresse noch die Zyklen.`,
   },
 
   ecrans: {
@@ -203,8 +204,8 @@ export const de: Contenu = {
         titre: 'Drei Dinge gehen dennoch hinaus',
         texte:
           `Die Seitenaufrufe, eine anonyme Gerätekennung, wenn Sie Benachrichtigungen ` +
-          `einschalten, und der Vorname des Kindes, wenn Sie die Fahrten in Google ` +
-          `Kalender schreiben.`,
+          `einschalten, und der Vorname des Kindes mit seinen Fahrten und deren Uhrzeiten, wenn ` +
+          `Sie sie in Google Kalender schreiben.`,
       },
     ],
     lien: 'Die Seite „Grenzen“ lesen',

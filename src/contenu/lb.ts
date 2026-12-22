@@ -81,8 +81,9 @@ export const lb: Contenu = {
       `Dräi Saache ginn awer eraus: d’Applikatioun zielt hir Säitenopruffer, wien ` +
       `d’Notifikatiounen aschalt, hannerleet eng anonym Apparat-Kennung op engem Server, sou ` +
       `laang wéi den Abonnement leeft, a wien d’Weeër an de Google Kalenner schreift, schéckt ` +
-      `de Virnumm vum Kand an den Numm vu senger Statioun bei Google. Weder Är Adress, nach ` +
-      `d’Cyclen.`,
+      `de Virnumm vum Kand, d’Bezeechnung an d’Zäite vun de Weeër a vum Bréngen an Ofhuelen am ` +
+      `Dillendapp, den Numm vu senger Statioun an déi geschate Zäit zu Fouss bis bei d’Statioun ` +
+      `bei Google. Weder Är Adress, nach d’Cyclen.`,
   },
 
   ecrans: {
@@ -202,7 +203,8 @@ export const lb: Contenu = {
         titre: 'Dräi Saache ginn awer eraus',
         texte:
           `D’Säitenopruffer, eng anonym Apparat-Kennung, wann Dir d’Notifikatiounen aschalt, ` +
-          `an de Virnumm vum Kand, wann Dir d’Weeër an de Google Kalenner schreift.`,
+          `an de Virnumm vum Kand mat senge Weeër an hiren Zäiten, wann Dir se an de Google ` +
+          `Kalenner schreift.`,
       },
     ],
     lien: 'D’Säit „Grenzen“ liesen',

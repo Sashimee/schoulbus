@@ -87,8 +87,10 @@ export const en: Contenu = {
     envoiNote:
       `Three things do leave all the same: the app counts its page views, turning on ` +
       `notifications stores an anonymous device identifier on a server for as long as the ` +
-      `subscription lasts, and writing the journeys into Google Calendar sends the child’s ` +
-      `first name and the name of their stop to Google. Not your address, not the cycles.`,
+      `subscription lasts, and writing the journeys into Google Calendar sends Google the ` +
+      `child’s first name, the label and times of the journeys and of drop-off and pick-up at ` +
+      `the Dillendapp, the name of their stop and the estimated walking time to the stop. Not ` +
+      `your address, not the cycles.`,
   },
 
   ecrans: {
@@ -208,7 +210,8 @@ export const en: Contenu = {
         titre: 'Three things do leave all the same',
         texte:
           `Page views, an anonymous device identifier if you turn on notifications, and the ` +
-          `child’s first name if you write the journeys into Google Calendar.`,
+          `child’s first name with their journeys and times if you write them into Google ` +
+          `Calendar.`,
       },
     ],
     lien: 'Read the “Limits” page',

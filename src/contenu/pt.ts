@@ -104,10 +104,12 @@ export const pt: Contenu = {
     envoi: 'dados da família que saem sem que os peça',
     envoiValeur: '0',
     envoiNote:
-      `Três coisas saem mesmo assim: a aplicação conta as suas visualizações de página, ativar as ` +
-      `notificações guarda um identificador anónimo do aparelho num servidor enquanto durar ` +
-      `a subscrição, e escrever os trajetos no Google Agenda envia à Google o nome próprio ` +
-      `da criança e o nome da sua paragem. Nem a sua morada, nem os ciclos.`,
+      `Três coisas saem mesmo assim: a aplicação conta as suas visualizações de página, ativar ` +
+      `as notificações guarda um identificador anónimo do aparelho num servidor enquanto durar ` +
+      `a subscrição, e escrever os trajetos no Google Agenda envia à Google o nome próprio da ` +
+      `criança, a designação e os horários dos trajetos e de quando a leva ou a vai buscar ao ` +
+      `Dillendapp, o nome da sua paragem e o tempo estimado a pé até à paragem. Nem a sua ` +
+      `morada, nem os ciclos.`,
   },
 
   ecrans: {
@@ -227,8 +229,8 @@ export const pt: Contenu = {
         titre: 'Três coisas saem mesmo assim',
         texte:
           `As visualizações de página, um identificador anónimo do aparelho se ativar as ` +
-          `notificações, e o nome próprio da criança se escrever os trajetos no ` +
-          `Google Agenda.`,
+          `notificações, e o nome próprio da criança com os seus trajetos e horários se os ` +
+          `escrever no Google Agenda.`,
       },
     ],
     lien: 'Ler a página «Limites»',
