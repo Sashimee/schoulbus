@@ -21,8 +21,10 @@ schoulbus#61 (T05), #62 (T16), #63 (T26).
 - Next : T16 (#62) attend la mise en production du plan campus
   (app T15) ; T26 (#63) se publie **en même temps** que les retards signalés (app T25), jamais
   avant — il rouvre le « 0 » et sa note.
-- Boucle `/loop` en cours (2026-12-22, demandée par Alex via l'Orchestrator) : elle surveille
-  l'application et reprend T16 dès que T15 est en ligne.
+- **Boucle `/loop` en pause depuis le 2026-12-26 vers 08:30 UTC, à la demande d'Alex**
+  (relayée par l'Orchestrator). Elle surveillait la mise en production de T15 (app#30) sur
+  `origin/main` de l'application, encore en 672ca25, pour reprendre T16 aussitôt. Ne la
+  relancer que sur demande d'Alex, directe ou par l'Orchestrator.
 
 ## State
 
